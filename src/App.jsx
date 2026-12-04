@@ -78,15 +78,7 @@ function App() {
             Formula One Dashboard
           </h1>
 
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(2, minmax(350px, 1fr))",
-              gap: "60px",
-              marginTop: "50px",
-              padding: "0 60px",
-            }}
-          >
+                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-16 mt-12 px-0 md:px-16">
             {teams.map((team) => (
               <TeamCard key={team.name} team={team} onClick={() => setSelectedTeam(team)} />
             ))}

@@ -42,12 +42,12 @@ function Weather() {
 
         {latest && (
           <div className="bg-gray-800 rounded-2xl p-6 text-white grid grid-cols-2 gap-4">
-            <div>🌡️ Air Temp: {latest.air_temperature}°C</div>
-            <div>🛣️ Track Temp: {latest.track_temperature}°C</div>
-            <div>💧 Humidity: {latest.humidity}%</div>
-            <div>🌬️ Wind Speed: {latest.wind_speed} m/s</div>
-            <div>🌧️ Rainfall: {latest.rainfall ? "Yes" : "No"}</div>
-            <div>📊 Pressure: {latest.pressure} mbar</div>
+            <div> Air Temp: {latest.air_temperature}°C</div>
+            <div>Track Temp: {latest.track_temperature}°C</div>
+            <div> Humidity: {latest.humidity}%</div>
+            <div> Wind Speed: {latest.wind_speed} m/s</div>
+            <div> Rainfall: {latest.rainfall ? "Yes" : "No"}</div>
+            <div> Pressure: {latest.pressure} mbar</div>
           </div>
         )}
       </div>
